@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="880" height="200" role="img" aria-label="OrzLee — Blog · Tech Notes · Digital Garden">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <radialGradient id="glow-light" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="bottom-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.7" />
+      <stop offset="40%" stop-color="#0EA5E9" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#CBD5E1" fill-opacity="0.55" />
+    </pattern>
+    <clipPath id="clip-light">
+      <rect x="1" y="1" width="878" height="198" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-light)">
+    <rect x="0" y="0" width="880" height="200" fill="url(#bg-light)" />
+    <rect x="0" y="0" width="880" height="200" fill="url(#grid-light)" />
+    <rect x="0" y="0" width="880" height="200" fill="url(#glow-light)" />
+    <rect x="0" y="197" width="880" height="3" fill="url(#bottom-bar-light)" />
+  </g>
+
+  <!-- Left: domain badge & typography -->
+  <g>
+    <rect x="52" y="38" width="122" height="26" rx="13" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1" />
+    <circle cx="67" cy="51" r="3.5" fill="#2563EB" />
+    <text x="79" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.2" fill="#1D4ED8">orzlee.com</text>
+
+    <text x="52" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#0F172A">OrzLee</text>
+    <rect x="52" y="127" width="44" height="3" rx="1.5" fill="url(#accent-light)" />
+    <text x="52" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.3" fill="#475569">Blog · Tech Notes · Digital Garden</text>
+  </g>
+
+  <!-- Right: minimalist editorial feed card -->
+  <g>
+    <rect x="638" y="46" width="190" height="118" rx="12" fill="#F1F5F9" fill-opacity="0.7" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" />
+    <rect x="622" y="34" width="190" height="118" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="622" y1="58" x2="812" y2="58" stroke="#F1F5F9" stroke-width="1" />
+
+    <circle cx="638" cy="46" r="2.8" fill="#CBD5E1" />
+    <circle cx="649" cy="46" r="2.8" fill="#CBD5E1" />
+    <circle cx="660" cy="46" r="2.8" fill="#CBD5E1" />
+    <text x="798" y="49.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">/feed</text>
+
+    <rect x="638" y="72" width="32" height="6" rx="3" fill="#2563EB" fill-opacity="0.85" />
+    <rect x="678" y="72" width="112" height="6" rx="3" fill="#CBD5E1" />
+
+    <rect x="638" y="92" width="32" height="6" rx="3" fill="#0EA5E9" fill-opacity="0.7" />
+    <rect x="678" y="92" width="90" height="6" rx="3" fill="#E2E8F0" />
+
+    <rect x="638" y="112" width="32" height="6" rx="3" fill="#94A3B8" fill-opacity="0.6" />
+    <rect x="678" y="112" width="76" height="6" rx="3" fill="#E2E8F0" />
+
+    <!-- Minimal RSS signal motif -->
+    <circle cx="786" cy="134" r="2.6" fill="#2563EB" />
+    <path d="M 786 125 A 9 9 0 0 1 795 134" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75" />
+    <path d="M 786 119 A 15 15 0 0 1 801 134" fill="none" stroke="#0EA5E9" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.55" />
+  </g>
+
+  <rect x="1" y="1" width="878" height="198" rx="16" fill="none" stroke="#E2E8F0" stroke-width="1" />
+</svg>
